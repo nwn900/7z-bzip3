@@ -1,6 +1,6 @@
 # 7-Zip BZip3
 
-Windows x64 fork of 7-Zip 26.00 with [`bzip3`](https://github.com/iczelia/bzip3)
+Windows x64 fork of 7-Zip 26.01 with [`bzip3`](https://github.com/iczelia/bzip3)
 integrated as a first-class archive format.
 
 ## What changed
